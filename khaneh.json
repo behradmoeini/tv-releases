@@ -1,0 +1,6 @@
+{
+  "version_code": 98,
+  "version_name": "1.0.98",
+  "apk_url": "https://raw.githubusercontent.com/behradmoeini/alphadl-tv-releases/main/KhanehLauncher.apk",
+  "notes": ["YouTube on the home screen now opens Parde.","The home screen no longer asks to update when only another app has changed."]
+}
