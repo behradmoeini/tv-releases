@@ -1,0 +1,12 @@
+{
+  "update_available": true,
+  "latest_version_code": 10107,
+  "latest_version_name": "1.0.1-ci.106",
+  "force_update": false,
+  "title": "Watch update",
+  "message": "A new build is available.",
+  "changes": ["Built from cad1eaaec85491fc799c73a3f8903abdebef8658"],
+  "apk_urls": {
+    "universal": "https://raw.githubusercontent.com/behradmoeini/alphadl-tv-releases/main/AlphaDL-TV.apk"
+  }
+}
